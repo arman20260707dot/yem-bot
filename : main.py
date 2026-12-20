@@ -13,7 +13,6 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.fsm.storage.memory import MemoryStorage
 
-
 BOT_TOKEN = "9151729429:AAEnedIiHTLa3vgQPFMTssBEWYdpxii4OUY"
 ADMIN_ID = 5933640149
 DB_PATH = "shop.db"
